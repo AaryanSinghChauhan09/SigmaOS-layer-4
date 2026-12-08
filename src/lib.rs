@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-layer-4 — OSI Layer 4 (Transport) component.
 //!
