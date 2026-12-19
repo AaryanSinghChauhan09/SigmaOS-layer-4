@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-4-maintenance
-description: Maintain SigmaOS-layer-4 (sigmaos): OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
+description: "Maintain SigmaOS-layer-4 (sigmaos): OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling"
 ---
 
 # SigmaOS-layer-4 Maintenance & Parity Skill
