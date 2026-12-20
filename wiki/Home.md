@@ -1,6 +1,6 @@
 # SigmaOS-layer-4
 
-SigmaOS sigmaos-layer-4 component
+OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling.
 
 ## Overview
 
