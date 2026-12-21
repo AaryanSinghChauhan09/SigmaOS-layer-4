@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-layer-4
 - **Description:** OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
-- **Implementation:** Rust crate — 2 source file(s), ~438 LOC
+- **Implementation:** Rust — 2 source file(s), ~438 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
