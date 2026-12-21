@@ -4,7 +4,7 @@ OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header ch
 
 ## Overview
 
-`SigmaOS-layer-4` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-layer-4` — OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
