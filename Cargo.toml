@@ -3,7 +3,7 @@ name = "SigmaOS-layer-4"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-4 component"
+description = "OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling"
 
 [lib]
 name = "layer_4"
