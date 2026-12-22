@@ -6,7 +6,7 @@ OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header ch
 
 SigmaOS-layer-4 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-4`, `sigmaos-layer-4`
 
 **Depends on:** (none)
 
