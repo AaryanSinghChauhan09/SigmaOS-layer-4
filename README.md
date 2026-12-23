@@ -2,9 +2,9 @@
 
 - **Description:** OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~438 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-4`, `sigmaos-layer-4`
 
 ## Quick start
