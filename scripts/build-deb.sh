@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
- OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
+ SigmaOS component: OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
