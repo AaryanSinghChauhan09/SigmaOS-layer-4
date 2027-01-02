@@ -1,6 +1,7 @@
 ## SigmaOS-layer-4
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-layer-4 — Development Plan
 - [layer-4_Wiki](layer-4_Wiki.md) — SigmaOS-layer-4 Component Wiki
 
 ## Fleet
